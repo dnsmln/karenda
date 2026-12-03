@@ -1,20 +1,20 @@
 {
-  "built_at": "2026-12-02T07:57:16+00:00",
+  "built_at": "2026-12-03T12:34:25+00:00",
   "sources": {
     "victoire": {
       "ok": true,
       "events": 15,
-      "last_ok": "2026-12-02"
+      "last_ok": "2026-12-03"
     },
     "cfmontreal": {
       "ok": true,
       "events": 7,
-      "last_ok": "2026-12-02"
+      "last_ok": "2026-12-03"
     },
     "placedesarts": {
       "ok": true,
       "events": 92,
-      "last_ok": "2026-12-02"
+      "last_ok": "2026-12-03"
     },
     "rideauvert": {
       "ok": false,
@@ -29,25 +29,24 @@
       "last_ok": "2026-11-05"
     },
     "cinemamoderne": {
-      "ok": false,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cinemamoderne.com', port=443): Max retries exceeded with url: /en/schedule/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cinemamoderne.com', port=443) at 0x7f28d340a1b0>, 'Connection to www.cinemamoderne.com timed out. (connect timeout=40)'))",
-      "kept_previous": 1,
-      "last_ok": "2026-11-30"
+      "ok": true,
+      "events": 1,
+      "last_ok": "2026-12-03"
     },
     "mbam": {
       "ok": true,
       "events": 9,
-      "last_ok": "2026-12-02"
+      "last_ok": "2026-12-03"
     },
     "tohu": {
       "ok": true,
       "events": 7,
-      "last_ok": "2026-12-02"
+      "last_ok": "2026-12-03"
     },
     "maisontheatre": {
       "ok": true,
       "events": 11,
-      "last_ok": "2026-12-02"
+      "last_ok": "2026-12-03"
     }
   },
   "karenda": 173,
