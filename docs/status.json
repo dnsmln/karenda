@@ -1,20 +1,20 @@
 {
-  "built_at": "2026-12-04T19:01:38+00:00",
+  "built_at": "2026-12-05T18:46:13+00:00",
   "sources": {
     "victoire": {
       "ok": true,
       "events": 15,
-      "last_ok": "2026-12-04"
+      "last_ok": "2026-12-05"
     },
     "cfmontreal": {
       "ok": true,
       "events": 7,
-      "last_ok": "2026-12-04"
+      "last_ok": "2026-12-05"
     },
     "placedesarts": {
       "ok": true,
       "events": 92,
-      "last_ok": "2026-12-04"
+      "last_ok": "2026-12-05"
     },
     "rideauvert": {
       "ok": false,
@@ -25,33 +25,33 @@
     "rocket": {
       "ok": false,
       "error": "RuntimeError: AHL_KEY not set (the HockeyTech feed key theahl.com's stats pages use)",
-      "kept_previous": 26,
+      "kept_previous": 25,
       "last_ok": "2026-11-05"
     },
     "cinemamoderne": {
       "ok": true,
       "events": 1,
-      "last_ok": "2026-12-04"
+      "last_ok": "2026-12-05"
     },
     "mbam": {
       "ok": true,
       "events": 9,
-      "last_ok": "2026-12-04"
+      "last_ok": "2026-12-05"
     },
     "tohu": {
       "ok": true,
-      "events": 7,
-      "last_ok": "2026-12-04"
+      "events": 8,
+      "last_ok": "2026-12-05"
     },
     "maisontheatre": {
       "ok": true,
       "events": 11,
-      "last_ok": "2026-12-04"
+      "last_ok": "2026-12-05"
     }
   },
   "karenda": 173,
-  "karenda-sports": 48,
-  "karenda-theatre": 115,
+  "karenda-sports": 47,
+  "karenda-theatre": 116,
   "karenda-cinema": 1,
   "karenda-museums": 9
 }
