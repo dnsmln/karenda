@@ -1,20 +1,20 @@
 {
-  "built_at": "2026-12-07T23:48:21+00:00",
+  "built_at": "2026-12-08T21:56:02+00:00",
   "sources": {
     "victoire": {
       "ok": true,
-      "events": 15,
-      "last_ok": "2026-12-07"
+      "events": 14,
+      "last_ok": "2026-12-08"
     },
     "cfmontreal": {
       "ok": true,
       "events": 7,
-      "last_ok": "2026-12-07"
+      "last_ok": "2026-12-08"
     },
     "placedesarts": {
       "ok": true,
       "events": 92,
-      "last_ok": "2026-12-07"
+      "last_ok": "2026-12-08"
     },
     "rideauvert": {
       "ok": false,
@@ -29,28 +29,29 @@
       "last_ok": "2026-11-05"
     },
     "cinemamoderne": {
-      "ok": true,
-      "events": 1,
+      "ok": false,
+      "error": "SSLError: HTTPSConnectionPool(host='www.cinemamoderne.com', port=443): Max retries exceeded with url: /en/schedule/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)')))",
+      "kept_previous": 1,
       "last_ok": "2026-12-07"
     },
     "mbam": {
       "ok": true,
       "events": 9,
-      "last_ok": "2026-12-07"
+      "last_ok": "2026-12-08"
     },
     "tohu": {
       "ok": true,
       "events": 8,
-      "last_ok": "2026-12-07"
+      "last_ok": "2026-12-08"
     },
     "maisontheatre": {
       "ok": true,
       "events": 11,
-      "last_ok": "2026-12-07"
+      "last_ok": "2026-12-08"
     }
   },
-  "karenda": 172,
-  "karenda-sports": 46,
+  "karenda": 171,
+  "karenda-sports": 45,
   "karenda-theatre": 116,
   "karenda-cinema": 1,
   "karenda-museums": 9
