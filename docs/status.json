@@ -1,20 +1,20 @@
 {
-  "built_at": "2026-12-13T01:59:05+00:00",
+  "built_at": "2026-12-14T01:53:04+00:00",
   "sources": {
     "victoire": {
       "ok": true,
-      "events": 14,
-      "last_ok": "2026-12-13"
+      "events": 13,
+      "last_ok": "2026-12-14"
     },
     "cfmontreal": {
       "ok": true,
       "events": 7,
-      "last_ok": "2026-12-13"
+      "last_ok": "2026-12-14"
     },
     "placedesarts": {
       "ok": true,
-      "events": 90,
-      "last_ok": "2026-12-13"
+      "events": 92,
+      "last_ok": "2026-12-14"
     },
     "rideauvert": {
       "ok": false,
@@ -31,28 +31,28 @@
     "cinemamoderne": {
       "ok": false,
       "error": "RuntimeError: no screenings parsed",
-      "kept_previous": 1,
+      "kept_previous": 0,
       "last_ok": "2026-12-07"
     },
     "mbam": {
       "ok": true,
       "events": 15,
-      "last_ok": "2026-12-13"
+      "last_ok": "2026-12-14"
     },
     "tohu": {
       "ok": true,
       "events": 7,
-      "last_ok": "2026-12-13"
+      "last_ok": "2026-12-14"
     },
     "maisontheatre": {
       "ok": true,
       "events": 11,
-      "last_ok": "2026-12-13"
+      "last_ok": "2026-12-14"
     }
   },
   "karenda": 173,
-  "karenda-sports": 44,
-  "karenda-theatre": 113,
-  "karenda-cinema": 1,
+  "karenda-sports": 43,
+  "karenda-theatre": 115,
+  "karenda-cinema": 0,
   "karenda-museums": 15
 }
