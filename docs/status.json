@@ -1,20 +1,20 @@
 {
-  "built_at": "2026-12-17T16:30:22+00:00",
+  "built_at": "2026-12-18T16:13:16+00:00",
   "sources": {
     "victoire": {
       "ok": true,
       "events": 13,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     "cfmontreal": {
       "ok": true,
       "events": 7,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     "placedesarts": {
       "ok": true,
-      "events": 93,
-      "last_ok": "2026-12-17"
+      "events": 92,
+      "last_ok": "2026-12-18"
     },
     "rideauvert": {
       "ok": false,
@@ -37,22 +37,22 @@
     "mbam": {
       "ok": true,
       "events": 15,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     "tohu": {
       "ok": true,
       "events": 7,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     },
     "maisontheatre": {
       "ok": true,
       "events": 11,
-      "last_ok": "2026-12-17"
+      "last_ok": "2026-12-18"
     }
   },
-  "karenda": 174,
+  "karenda": 173,
   "karenda-sports": 43,
-  "karenda-theatre": 116,
+  "karenda-theatre": 115,
   "karenda-cinema": 0,
   "karenda-museums": 15
 }
