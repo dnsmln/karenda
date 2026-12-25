@@ -1,24 +1,24 @@
 {
-  "built_at": "2026-12-24T17:14:51+00:00",
+  "built_at": "2026-12-25T17:13:56+00:00",
   "sources": {
     "victoire": {
       "ok": true,
       "events": 13,
-      "last_ok": "2026-12-24"
+      "last_ok": "2026-12-25"
     },
     "cfmontreal": {
       "ok": true,
       "events": 7,
-      "last_ok": "2026-12-24"
+      "last_ok": "2026-12-25"
     },
     "placedesarts": {
       "ok": true,
       "events": 91,
-      "last_ok": "2026-12-24"
+      "last_ok": "2026-12-25"
     },
     "rideauvert": {
       "ok": false,
-      "error": "HTTPError: 404 Client Error: Not Found for url: https://rideauvert.qc.ca/programmation/",
+      "error": "RuntimeError: no events parsed",
       "kept_previous": 5,
       "last_ok": "2026-11-23"
     },
@@ -37,17 +37,17 @@
     "mbam": {
       "ok": true,
       "events": 15,
-      "last_ok": "2026-12-24"
+      "last_ok": "2026-12-25"
     },
     "tohu": {
       "ok": true,
       "events": 7,
-      "last_ok": "2026-12-24"
+      "last_ok": "2026-12-25"
     },
     "maisontheatre": {
       "ok": true,
       "events": 11,
-      "last_ok": "2026-12-24"
+      "last_ok": "2026-12-25"
     }
   },
   "karenda": 172,
