@@ -1,24 +1,24 @@
 {
-  "built_at": "2026-12-27T16:57:20+00:00",
+  "built_at": "2026-12-28T20:48:02+00:00",
   "sources": {
     "victoire": {
       "ok": true,
-      "events": 13,
-      "last_ok": "2026-12-27"
+      "events": 12,
+      "last_ok": "2026-12-28"
     },
     "cfmontreal": {
       "ok": true,
       "events": 7,
-      "last_ok": "2026-12-27"
+      "last_ok": "2026-12-28"
     },
     "placedesarts": {
       "ok": true,
-      "events": 91,
-      "last_ok": "2026-12-27"
+      "events": 90,
+      "last_ok": "2026-12-28"
     },
     "rideauvert": {
       "ok": false,
-      "error": "RuntimeError: no events parsed",
+      "error": "HTTPError: 404 Client Error: Not Found for url: https://rideauvert.qc.ca/programmation/",
       "kept_previous": 5,
       "last_ok": "2026-11-23"
     },
@@ -37,22 +37,22 @@
     "mbam": {
       "ok": true,
       "events": 15,
-      "last_ok": "2026-12-27"
+      "last_ok": "2026-12-28"
     },
     "tohu": {
       "ok": true,
       "events": 7,
-      "last_ok": "2026-12-27"
+      "last_ok": "2026-12-28"
     },
     "maisontheatre": {
       "ok": true,
       "events": 11,
-      "last_ok": "2026-12-27"
+      "last_ok": "2026-12-28"
     }
   },
-  "karenda": 172,
-  "karenda-sports": 43,
-  "karenda-theatre": 114,
+  "karenda": 170,
+  "karenda-sports": 42,
+  "karenda-theatre": 113,
   "karenda-cinema": 0,
   "karenda-museums": 15
 }
