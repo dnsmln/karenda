@@ -1,20 +1,20 @@
 {
-  "built_at": "2026-12-28T20:48:02+00:00",
+  "built_at": "2026-12-29T17:56:58+00:00",
   "sources": {
     "victoire": {
       "ok": true,
       "events": 12,
-      "last_ok": "2026-12-28"
+      "last_ok": "2026-12-29"
     },
     "cfmontreal": {
       "ok": true,
       "events": 7,
-      "last_ok": "2026-12-28"
+      "last_ok": "2026-12-29"
     },
     "placedesarts": {
       "ok": true,
       "events": 90,
-      "last_ok": "2026-12-28"
+      "last_ok": "2026-12-29"
     },
     "rideauvert": {
       "ok": false,
@@ -37,17 +37,17 @@
     "mbam": {
       "ok": true,
       "events": 15,
-      "last_ok": "2026-12-28"
+      "last_ok": "2026-12-29"
     },
     "tohu": {
       "ok": true,
       "events": 7,
-      "last_ok": "2026-12-28"
+      "last_ok": "2026-12-29"
     },
     "maisontheatre": {
       "ok": true,
       "events": 11,
-      "last_ok": "2026-12-28"
+      "last_ok": "2026-12-29"
     }
   },
   "karenda": 170,
